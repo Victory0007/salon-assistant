@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Willow Street Hair Studio</title>
+  <link rel="icon" href="data:,">
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+    #draft { border: 1px solid #888; border-radius: 8px; padding: 1rem; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Willow Street Hair Studio</h1>
+  <p>Ask about prices and opening hours, or prepare a booking. <em>This is a made-up salon for a demo.</em></p>
+
+  <aiconnect-chat variant="inline"
+    suggestions='["How much are box braids?", "Are you open on Sunday?"]'></aiconnect-chat>
+
+  <section id="draft" hidden>
+    <h2>Your booking message (not sent yet)</h2>
+    <p id="draft-text"></p>
+    <button type="button" id="copy">Copy message</button>
+  </section>
+
+  <script type="module" src="app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1.27/dist/aiconnect-elements.js" defer></script>
+</body>
+</html>

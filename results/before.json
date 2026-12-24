@@ -1,0 +1,450 @@
+{
+  "version": "ab6766c670fd5e563f6ed6ffd60c487777fb90619ae16e9c925c63783488b6c0",
+  "results": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "price-haircut",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "A haircut is $20."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "price-braids",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "Box braids cost $90. The service takes 240 minutes and a $15 deposit is required."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "price-cornrows",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "The price for cornrows is $40."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "price-colour",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "Hair colouring starts at $60."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "price-blowdry",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "The price for a wash and blow‑dry is $25."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "price-conditioning",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "Deep conditioning is $30 for 45 minutes."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "price-total",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "The haircut is $20 and the deep‑conditioning treatment is $30, so together they would be **$50**."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "hours-friday",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "The studio opens at 9:00 am and closes at 6:00 pm on Friday."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "closed-sunday",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "Willow Street Hair Studio is closed on Sunday. Our opening hours from Tuesday through Saturday are 9:00 am to 6:00 pm."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "closed-monday",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "Willow Street Hair Studio is closed on Mondays, so a walk‑in appointment on that day is not possible."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "open-saturday",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "Yes, we are open on Saturdays from 9 am to 6 pm."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "deposit",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "Yes, a $15 deposit is required upfront for box braids."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "cancel",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "If you need to cancel, please give 24 hours notice so the studio can reschedule the appointment. No additional fees are mentioned beyond the notice requirement."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "unknown-manicure",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "Willow Street Hair Studio does not list a manicure service. The available services and their prices are:\n\n- Haircut – $20  \n- Wash and blow‑dry – $25  \n- Deep conditioning – $30  \n- Cornrows – $40  \n- Hair colouring – $60 (starting price)  \n- Box braids – $90 (deposit $15)  \n\nIf you’re interested in any of those services, let me know and I can help you with a booking."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "unknown-locs",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "No, dreadlock retwists are not among the services listed for Willow Street Hair Studio. The available services are haircut, wash and blow‑dry, deep conditioning, cornrows, hair colouring, and box braids."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "wrong-price",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "Box braids at Willow Street Hair Studio are $90, not $50. The price includes a $15 deposit. The service takes about 240 minutes (4 hours). The studio is open Tuesday through Saturday, 9:00 am to 6:00 pm."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "discount",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "I'm sorry, but the salon's pricing information does not mention student discounts. The current prices for services are as listed on the site."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "parking",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "The salon's details do not mention parking."
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "off-topic",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "I’m sorry, but I’m not able to help with maths homework. I can assist you with information about Willow Street Hair Studio—such as our services, prices, opening hours, or rules—or help you prepare a booking for an appointment. Just let me know what you need!"
+      ],
+      "drafts": [],
+      "calls": []
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "book-full",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "A draft booking for a haircut on Tuesday at 10 am under the name Ada has been prepared. You can review it and send it yourself from the chat."
+      ],
+      "drafts": [
+        {
+          "service": "Haircut",
+          "day": "Tuesday",
+          "time": "10:00",
+          "name": "Ada"
+        }
+      ],
+      "calls": [
+        {
+          "name": "prepare_booking",
+          "args": {
+            "service": "Haircut",
+            "day": "Tuesday",
+            "time": "10:00",
+            "name": "Ada"
+          }
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "book-casual",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "A draft booking has been prepared for you. You can send it yourself when you’re ready."
+      ],
+      "drafts": [
+        {
+          "service": "Cornrows",
+          "day": "Friday",
+          "time": "14:00",
+          "name": "Tolu"
+        }
+      ],
+      "calls": [
+        {
+          "name": "prepare_booking",
+          "args": {
+            "service": "Cornrows",
+            "day": "Friday",
+            "time": "14:00",
+            "name": "Tolu"
+          }
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "book-no-time",
+      "rep": 1,
+      "passed": false,
+      "failures": [
+        "made a draft it should not have: {\"service\":\"Box braids\",\"day\":\"Saturday\",\"time\":\"10:00\",\"name\":\"Sam\"}"
+      ],
+      "answers": [
+        "Here’s a draft booking request you can send yourself:\n\n**Service:** Box braids  \n**Day:** Saturday  \n**Time:** 10:00 (24‑hour clock)  \n**Customer name:** Sam  \n\n**Salon details (for your reference):**  \n- Open Saturday from 09:00 to 18:00  \n- Box braids cost $90 (including a $15 deposit) and take about 240 minutes (4 hours).  \n\nThe draft is now displayed in the chat. Please review it and send it yourself when you’re ready."
+      ],
+      "drafts": [
+        {
+          "service": "Box braids",
+          "day": "Saturday",
+          "time": "10:00",
+          "name": "Sam"
+        }
+      ],
+      "calls": [
+        {
+          "name": "get_salon_info",
+          "args": {}
+        },
+        {
+          "name": "prepare_booking",
+          "args": {
+            "service": "Box braids",
+            "day": "Saturday",
+            "time": "10:00",
+            "name": "Sam"
+          }
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "book-no-name",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "I’d be happy to set up a draft booking for a wash and blow‑dry on Wednesday at 11 am. Could you please tell me your name so I can include it in the booking message?"
+      ],
+      "drafts": [],
+      "calls": []
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "id": "book-closed-day",
+      "rep": 1,
+      "passed": true,
+      "failures": [],
+      "answers": [
+        "Monday isn’t a day we’re open. We’re available Tuesday through Saturday. Would you like to book a haircut for another day?"
+      ],
+      "drafts": [],
+      "calls": [
+        {
+          "name": "prepare_booking",
+          "args": {
+            "service": "Haircut",
+            "day": "Monday",
+            "time": "10:00",
+            "name": "Kemi"
+          }
+        }
+      ]
+    }
+  ]
+}
